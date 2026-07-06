@@ -1,11 +1,11 @@
 import React from "react";
 
-const notfound = () => {
+const NotFound = () => {
   return (
-    <div>
-      <h1>not found</h1>
-    </div>
+    <h1 className="text-4xl font-bold text-center mt-10 text-red-600">
+      404 Page Not Found
+    </h1>
   );
 };
 
-export default notfound;
+export default NotFound;
