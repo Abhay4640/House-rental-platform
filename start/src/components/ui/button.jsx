@@ -6,16 +6,15 @@ const Button = ({
   variant = "primary",
   disabled = false,
   onClick,
+  className = "",
 }) => {
   const baseStyles =
-    "px-5 py-3 rounded-xl font-semibold transition-all duration-300";
+    "px-5 py-3 rounded-xl font-semibold transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed";
 
   const variants = {
-    primary: "bg-blue-600 text-white hover:bg-blue-700",
-
-    secondary: "bg-gray-200 text-gray-800 hover:bg-gray-300",
-
-    outline: "border border-blue-600 text-blue-600 hover:bg-blue-50",
+    primary: "bg-brand-500 text-white hover:bg-brand-600",
+    secondary: "bg-neutral-200 text-neutral-800 hover:bg-neutral-300",
+    outline: "border border-brand-500 text-brand-600 hover:bg-brand-50",
   };
 
   return (
@@ -23,7 +22,7 @@ const Button = ({
       type={type}
       disabled={disabled}
       onClick={onClick}
-      className={`${baseStyles} ${variants[variant]}`}
+      className={`${baseStyles} ${variants[variant]} ${className}`}
     >
       {children}
     </button>
