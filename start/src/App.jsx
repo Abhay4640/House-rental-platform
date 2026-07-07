@@ -3,12 +3,14 @@ import Button from "./components/ui/Button";
 
 const App = () => {
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-center gap-5">
-      <Button>Primary Button</Button>
-
-      <Button variant="secondary">Secondary Button</Button>
-
-      <Button variant="outline">Outline Button</Button>
+    <div className="p-6 bg-neutral-50 dark:bg-neutral-900">
+      <h1 className="font-display text-4xl text-brand-600">Test Heading</h1>
+      <p className="font-sans text-neutral-700">
+        Body text in Plus Jakarta Sans.
+      </p>
+      <div className="mt-4 p-4 rounded-2xl shadow-glass backdrop-blur-glass bg-white/40">
+        Glass card test
+      </div>
     </div>
   );
 };

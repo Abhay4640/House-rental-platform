@@ -1,11 +1,58 @@
 @import "tailwindcss";
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* Enables `dark:` variants via a class on <html>, not just OS preference */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Warm neutral palette — replaces Tailwind's default cool-toned gray */
+  --color-neutral-50: #faf7f2;
+  --color-neutral-100: #f3ede4;
+  --color-neutral-200: #e7ddd0;
+  --color-neutral-300: #d6c7b4;
+  --color-neutral-700: #5c5347;
+  --color-neutral-800: #3d362c;
+  --color-neutral-900: #241f19;
+
+  /* Brand accent — warm coral/terracotta */
+  --color-brand-50: #fff1ec;
+  --color-brand-100: #ffe1d6;
+  --color-brand-400: #ff7a59;
+  --color-brand-500: #ff5a36;
+  --color-brand-600: #e8481f;
+  --color-brand-700: #c2380f;
+
+  /* Secondary accent — sage green, for success/confirm states */
+  --color-sage-100: #e8ede3;
+  --color-sage-400: #8ca37b;
+  --color-sage-600: #5f7a4d;
+
+  /* Fonts */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, serif;
+
+  /* Radius */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px -2px rgba(61, 54, 44, 0.08);
+  --shadow-glass: 0 8px 32px 0 rgba(31, 25, 20, 0.1);
+
+  /* Easing — gentle ease-out, feels premium rather than snappy/corporate */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Animation */
+  --animate-fade-in-up: fadeInUp 0.4s ease-out;
 }
 
-body {
-  font-family: sans-serif;
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
